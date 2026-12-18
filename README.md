@@ -2,14 +2,14 @@
 
 ### ⛳ Off the keyboard
 
-<a href="https://fairwayfinder.pro/golf/george/">
-  <img src="https://fairwayfinder.pro/golf/george/card.png" alt="George Bjork's golf stats" width="400">
+<a href="https://parsecgolf.com/golf/george/">
+  <img src="https://parsecgolf.com/golf/george/card.png" alt="George Bjork's golf stats" width="400">
 </a>
 
-I built [FairwayFinder](https://fairwayfinder.pro), an iPhone golf stat tracker with an ASP.NET Core
+I built [Parsec Golf](https://parsecgolf.com), an iPhone golf stat tracker with an ASP.NET Core
 API, PostgreSQL and a strokes-gained engine. That card is generated nightly from my real rounds.
 
-[![Golf stats](https://fairwayfinder.pro/golf/george/badge.svg)](https://fairwayfinder.pro/golf/george/)
+[![Golf stats](https://parsecgolf.com/golf/george/badge.svg)](https://parsecgolf.com/golf/george/)
 
 
 <!---
